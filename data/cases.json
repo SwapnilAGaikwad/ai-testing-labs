@@ -1,0 +1,5 @@
+[
+  {"id": "TC-1", "module": "refunds", "title": "Refund inside 30 days", "priority": "high"},
+  {"id": "TC-2", "module": "refunds", "title": "Refund after 30 days", "priority": "high"},
+  {"id": "TC-3", "module": "shipping", "title": "Free shipping over 50 dollars", "priority": "low"}
+]

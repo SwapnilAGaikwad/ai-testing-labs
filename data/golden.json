@@ -1,0 +1,6 @@
+[
+  {"q": "How many days do I have to request a refund?", "must": ["30"], "never": ["60", "90"]},
+  {"q": "What does code PAY-402 mean?", "must": ["declined"], "never": ["duplicate"]},
+  {"q": "How much does standard shipping cost?", "must": ["4"], "never": ["10"]},
+  {"q": "Do you price match?", "must": ["Insufficient information"], "never": ["yes"]}
+]
