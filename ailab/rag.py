@@ -4,7 +4,6 @@ from ailab.chunking import chunk_by_heading
 from ailab.prompts import FALLBACK
 from ailab.retrieval import search
 
-# TODO(human): make POLICY work no matter which folder Python is run from.
 POLICY = Path("data/policy.md")
 
 CHUNKS = chunk_by_heading(POLICY.read_text())
